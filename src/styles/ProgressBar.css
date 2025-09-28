@@ -1,0 +1,58 @@
+.progress-container {
+  display: flex;
+  gap: 4px;
+  padding: 8px 16px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, transparent 100%);
+}
+
+.progress-bar {
+  flex: 1;
+  height: 2px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 1px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #fff;
+  border-radius: 1px;
+  transition: width 0.1s linear;
+  transform-origin: left;
+}
+
+.progress-fill.completed {
+  width: 100% !important;
+  transition: none;
+}
+
+.progress-fill.active {
+  animation: none;
+}
+
+.progress-fill.pending {
+  width: 0% !important;
+  transition: none;
+}
+
+.progress-fill.paused {
+  animation-play-state: paused;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .progress-container {
+    gap: 2px;
+    padding: 8px 12px;
+  }
+  
+  .progress-bar {
+    height: 2px;
+  }
+}

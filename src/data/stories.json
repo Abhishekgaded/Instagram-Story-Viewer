@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "user": "john_doe",
+    "profilePic": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 101,
+        "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=600&fit=crop",
+        "timestamp": "2h ago"
+      },
+      {
+        "id": 102,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=600&fit=crop",
+        "timestamp": "3h ago"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "user": "jane_smith",
+    "profilePic": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 201,
+        "image": "https://images.unsplash.com/photo-1501436513145-30f24e19fcc4?w=400&h=600&fit=crop",
+        "timestamp": "1h ago"
+      },
+      {
+        "id": 202,
+        "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=600&fit=crop",
+        "timestamp": "4h ago"
+      },
+      {
+        "id": 203,
+        "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=600&fit=crop",
+        "timestamp": "5h ago"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "user": "mike_wilson",
+    "profilePic": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 301,
+        "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=600&fit=crop",
+        "timestamp": "30m ago"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "user": "sarah_jones",
+    "profilePic": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 401,
+        "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=400&h=600&fit=crop",
+        "timestamp": "6h ago"
+      },
+      {
+        "id": 402,
+        "image": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=400&h=600&fit=crop",
+        "timestamp": "7h ago"
+      }
+    ]
+  }
+]

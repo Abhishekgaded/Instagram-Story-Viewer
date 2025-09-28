@@ -1,0 +1,98 @@
+.stories-container {
+  background: #fff;
+  border-bottom: 1px solid #dbdbdb;
+  padding: 16px 0;
+}
+
+.stories-list {
+  display: flex;
+  overflow-x: auto;
+  padding: 0 16px;
+  gap: 16px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer/Edge */
+}
+
+.stories-list::-webkit-scrollbar {
+  display: none; /* Chrome/Safari/Opera */
+}
+
+.story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.story-item:active {
+  transform: scale(0.95);
+}
+
+.story-ring {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  padding: 2px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+  display: block;
+}
+
+.story-username {
+  font-size: 12px;
+  color: #262626;
+  font-weight: 400;
+  max-width: 66px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .stories-container {
+    padding: 12px 0;
+  }
+  
+  .stories-list {
+    padding: 0 12px;
+    gap: 12px;
+  }
+  
+  .story-ring {
+    width: 56px;
+    height: 56px;
+  }
+  
+  .story-avatar {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .story-username {
+    font-size: 11px;
+    max-width: 56px;
+  }
+}
+
+/* Smooth scrolling for touch devices */
+@media (hover: none) and (pointer: coarse) {
+  .stories-list {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+}
